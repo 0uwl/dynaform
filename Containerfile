@@ -7,7 +7,7 @@ FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada
 # Debian security fixes arrive through this digest: Dependabot bumps it
 # (.github/dependabot.yml), and the Trivy scan reports what the current one
 # carries.
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 
 RUN useradd --create-home --uid 1000 dynaform
 WORKDIR /app
